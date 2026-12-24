@@ -1,5 +1,7 @@
 # Fantasy Football Manager
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-krmisystems-fantasy-football-manager-201a517b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-krmisystems-fantasy-football-manager-201a517b)
+
 ESPN fantasy football team management for **Codex and other Model Context Protocol (MCP) clients**.
 Season operations use authenticated HTTP without Chrome or Playwright.
 Connect your league, sync its roster, and calculate a legal weekly lineup from current projections.
